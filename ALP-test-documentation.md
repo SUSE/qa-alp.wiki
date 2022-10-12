@@ -11,6 +11,9 @@ https://build.opensuse.org/project/monitor/SUSE:ALP
 Downloadable ALP images:
 https://download.opensuse.org/repositories/SUSE:/ALP/images/
 
+General ALP documentation:
+https://susedoc.github.io/doc-modular/main/single-html/alp/
+
 
 COCKPIT MANUAL TEST
 Preparation
