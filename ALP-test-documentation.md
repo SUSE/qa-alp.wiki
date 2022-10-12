@@ -1,12 +1,13 @@
 Welcome to the qa-alp wiki!
 
+List of useful links:
+OpenQA test results:
 https://openqa.opensuse.org/group_overview/100
-
+Available ALP builds:
 https://build.opensuse.org/project/monitor/SUSE:ALP
-
+Downloadable ALP images:
 https://download.opensuse.org/repositories/SUSE:/ALP/images/
 
-https://github.com/cockpit-project/cockpit/tree/main/test
 
 COCKPIT MANUAL TEST
 Preparation
@@ -71,5 +72,8 @@ firewall-cmd --list-ports
 If this doesn't work, try disabling the firewall:
 systemctl status firewalld
 
-Cockpit pupetteer
+Cockpit puppetteer
 https://cockpit-project.org/external/source/test/README
+
+Cockpit integration tests:
+https://github.com/cockpit-project/cockpit/tree/main/test
