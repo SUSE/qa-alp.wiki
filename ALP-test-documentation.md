@@ -1,10 +1,13 @@
 Welcome to the qa-alp wiki!
 
 List of useful links:
+
 OpenQA test results:
 https://openqa.opensuse.org/group_overview/100
+
 Available ALP builds:
 https://build.opensuse.org/project/monitor/SUSE:ALP
+
 Downloadable ALP images:
 https://download.opensuse.org/repositories/SUSE:/ALP/images/
 
